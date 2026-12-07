@@ -1,0 +1,17 @@
+{
+ "repo": "dahahe1/ddlc-plus",
+ "home": "d6a9d7841e72eb62f0c08b95fd449a7d5ee98e1a",
+ "entry": "https://cdn.jsdelivr.net/gh/dahahe1/ddlc-plus@d6a9d7841e72eb62f0c08b95fd449a7d5ee98e1a/index.html",
+ "shards": {
+  "s00": "d6a9d7841e72eb62f0c08b95fd449a7d5ee98e1a",
+  "s01": "3166c012712ab3ce96d1a0bc3b9d70a5fdd6465a",
+  "s02": "0a44f2dcd17fe86e87155cd554faf8fb9cc529dc",
+  "s03": "45d0952fb3b1bec3f7db8ac3ce6b0ebe0d4f0eb9",
+  "s04": "4810228b4d8d4f0bf085b562eade45252a9bce7f",
+  "s05": "30c0f5b716f459e13850ef9d2cfa3b25e6bf4a10",
+  "s06": "a9d05b1dbaa53fa626faf37847f8a0890d80240c",
+  "s07": "779a93ce8482a08d37ec9e8bbb3305d2af0f152e",
+  "s08": "e37c5d233bebc13c4304832a1bb5d825604bb95a"
+ },
+ "bytes": 354190511
+}

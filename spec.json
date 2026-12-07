@@ -1,0 +1,17 @@
+{
+  "repo": "dahahe1/ddlc-plus",
+  "tagPrefix": "s",
+  "sources": [
+    { "local": "E:/Downloads/game-htmls/ddlcplus" }
+  ],
+  "exclude": ["^index\\.html\\.symbols$", "^service-worker\\.js$"],
+  "pages": ["index.html"],
+  "home": ["^(renpy-pre\\.js|renpy\\.js|web-presplash\\.jpg|manifest\\.json|pwa_catalog\\.json)$", "^icons/"],
+  "patch": {
+    "index.html": [
+      ["  <link rel=\"manifest\" href=\"manifest.json\" crossorigin=\"use-credentials\" />\n", ""],
+      ["      // Register the service worker.\n      if (navigator.serviceWorker) {\n          if (!navigator.serviceWorker.controller) {\n              navigator.serviceWorker.register('./service-worker.js', { updateViaCache: 'all' });\n          }\n      }\n", ""],
+      [" integrity=\"sha256-wzGe026C+pR1/3XkeurUgUrMMGs/ed8lpwXbNQI82TY\"", ""]
+    ]
+  }
+}
